@@ -37,3 +37,13 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+backup.xml
+chosenHeadphones.xml
+logs
+.idea/*
+userActivities.xml
+
+.env
+
+config.xml
