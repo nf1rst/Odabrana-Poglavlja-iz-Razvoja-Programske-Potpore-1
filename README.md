@@ -37,7 +37,7 @@ The application follows a layered, pattern-based structure that keeps the JavaFX
 ├─────────────────────────────┤
 │  Service / API client       │  Logic, validation, API fetching
 ├─────────────────────────────┤
-│  DAO / Repository           │  SQL queries via JDBC
+│  Repository                 │  SQL queries via JDBC
 ├─────────────────────────────┤
 │  HikariCP  →  MSSQL         │  Pooled connections
 └─────────────────────────────┘
@@ -55,7 +55,7 @@ Adjust names to match your project.
 ```
 headphone-manager/
 ├── src/main/java/hr/algebra
-│   ├── Main.java                  # JavaFX entry point
+│   ├── MainApplication.java                  # JavaFX entry point
 │   ├── models/                     # Headphone and other entities
 │   ├── database/                  # db initialization inside a static block
 │   ├── exceptions/                # custom exceptions
