@@ -10570,3 +10570,186 @@
 2026-06-10 18:37:31 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - keepalive: connection ConnectionID:4 ClientConnectionId: 54eb3ad0-2530-4e53-ac69-a9fb780ab1fa is alive
 2026-06-10 18:37:45 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
 2026-06-10 18:37:45 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - HikariPool-1 - configuration:
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - allowPoolSuspension.............false
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - autoCommit......................true
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - catalog.........................none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - connectionInitSql...............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - connectionTestQuery.............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - connectionTimeout...............30000
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - credentials.....................com.zaxxer.hikari.util.Credentials@2019c532
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProvider.............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProviderClassName....none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSource......................none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceClassName.............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceJNDI..................none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceProperties............{password=<masked>}
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - driverClassName.................none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverride...............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverrideClassName......none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckProperties...........{}
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckRegistry.............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - idleTimeout.....................600000
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - initializationFailTimeout.......1
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - isolateInternalQueries..........false
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - jdbcUrl.........................jdbc:sqlserver://localhost:1433;databaseName=HeadphonesDB;encrypt=false;trustServerCertificate=true
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - keepaliveTime...................120000
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - leakDetectionThreshold..........0
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - maxLifetime.....................1800000
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - maximumPoolSize.................10
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - metricRegistry..................none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - metricsTrackerFactory...........none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - minimumIdle.....................10
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - password........................<masked>
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - poolName........................"HikariPool-1"
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - readOnly........................false
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - registerMbeans..................false
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - scheduledExecutor...............none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - schema..........................none
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - threadFactory...................internal
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - transactionIsolation............default
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - username........................""
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - validationTimeout...............5000
+2026-12-20 17:22:42 [Thread-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-20 17:22:42 [Thread-3] DEBUG c.z.hikari.util.DriverDataSource - Loaded driver with class name com.microsoft.sqlserver.jdbc.SQLServerDriver for jdbcUrl=jdbc:sqlserver://localhost:1433;databaseName=HeadphonesDB;encrypt=false;trustServerCertificate=true
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (8888c2bf-76bb-4fd4-9541-0aecfe18d9f0)
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Failed to create/setup connection (8888c2bf-76bb-4fd4-9541-0aecfe18d9f0): Login failed for user ''. ClientConnectionId:89f55f10-a5c8-4385-8862-0de7ae8290d0
+2026-12-20 17:22:42 [Thread-3] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Cannot acquire connection from data source
+com.microsoft.sqlserver.jdbc.SQLServerException: Login failed for user ''. ClientConnectionId:89f55f10-a5c8-4385-8862-0de7ae8290d0
+	at com.microsoft.sqlserver.jdbc.SQLServerException.makeFromDatabaseError(SQLServerException.java:259)
+	at com.microsoft.sqlserver.jdbc.TDSTokenHandler.onEOF(tdsparser.java:304)
+	at com.microsoft.sqlserver.jdbc.TDSParser.parse(tdsparser.java:137)
+	at com.microsoft.sqlserver.jdbc.TDSParser.parse(tdsparser.java:42)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.sendLogon(SQLServerConnection.java:6612)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.logon(SQLServerConnection.java:5154)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection$LogonCommand.doExecute(SQLServerConnection.java:5087)
+	at com.microsoft.sqlserver.jdbc.TDSCommand.execute(IOBuffer.java:7675)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.executeCommand(SQLServerConnection.java:4137)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.connectHelper(SQLServerConnection.java:3583)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.login(SQLServerConnection.java:3172)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.connectInternal(SQLServerConnection.java:3014)
+	at com.microsoft.sqlserver.jdbc.SQLServerConnection.connect(SQLServerConnection.java:1836)
+	at com.microsoft.sqlserver.jdbc.SQLServerDriver.connect(SQLServerDriver.java:1246)
+	at com.zaxxer.hikari.util.DriverDataSource.getConnection(DriverDataSource.java:144)
+	at com.zaxxer.hikari.pool.PoolBase.newConnection(PoolBase.java:373)
+	at com.zaxxer.hikari.pool.PoolBase.newPoolEntry(PoolBase.java:210)
+	at com.zaxxer.hikari.pool.HikariPool.createPoolEntry(HikariPool.java:488)
+	at com.zaxxer.hikari.pool.HikariPool.checkFailFast(HikariPool.java:576)
+	at com.zaxxer.hikari.pool.HikariPool.<init>(HikariPool.java:97)
+	at com.zaxxer.hikari.HikariDataSource.<init>(HikariDataSource.java:80)
+	at hr.algebra.database.DataSource.<clinit>(DataSource.java:27)
+	at hr.algebra.repositories.implementation.UserRepositoryImpl.getByUsername(UserRepositoryImpl.java:23)
+	at hr.algebra.repositories.implementation.UserRepositoryImpl.usernameExists(UserRepositoryImpl.java:36)
+	at hr.algebra.services.UserService.registerAdmin(UserService.java:57)
+	at hr.algebra.services.DBInitiatorService.insertAdmin(DBInitiatorService.java:28)
+	at hr.algebra.MainApplication$1.call(MainApplication.java:29)
+	at hr.algebra.MainApplication$1.call(MainApplication.java:24)
+	at javafx.graphics@25/javafx.concurrent.Task$TaskCallable.call(Task.java:1407)
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:328)
+	at java.base/java.lang.Thread.run(Thread.java:1474)
+2026-12-20 17:22:43 [Thread-3] ERROR hr.algebra.util.LoggingUtil - [Hikari static error] CAUSE = [com.zaxxer.hikari.pool.HikariPool$PoolInitializationException: Failed to initialize pool: Login failed for user ''. ClientConnectionId:89f55f10-a5c8-4385-8862-0de7ae8290d0]
+2026-12-20 17:22:43 [JavaFX Application Thread] ERROR hr.algebra.util.LoggingUtil - [Failed inserting starting data into database] CAUSE = [javafx.concurrent.WorkerStateEvent[source=hr.algebra.MainApplication$1@6f5266df[Completed exceptionally: java.lang.NullPointerException: Cannot invoke "com.zaxxer.hikari.HikariDataSource.getConnection()" because "hr.algebra.database.DataSource.ds" is null]]]
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - HikariPool-1 - configuration:
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - allowPoolSuspension.............false
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - autoCommit......................true
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - catalog.........................none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - connectionInitSql...............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - connectionTestQuery.............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - connectionTimeout...............30000
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - credentials.....................com.zaxxer.hikari.util.Credentials@37f9f4dc
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProvider.............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - credentialsProviderClassName....none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSource......................none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceClassName.............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceJNDI..................none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - dataSourceProperties............{password=<masked>}
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - driverClassName.................none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverride...............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - exceptionOverrideClassName......none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckProperties...........{}
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - healthCheckRegistry.............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - idleTimeout.....................600000
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - initializationFailTimeout.......1
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - isolateInternalQueries..........false
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - jdbcUrl.........................jdbc:sqlserver://localhost:1433;databaseName=HeadphonesDB;encrypt=false;trustServerCertificate=true
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - keepaliveTime...................120000
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - leakDetectionThreshold..........0
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - maxLifetime.....................1800000
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - maximumPoolSize.................10
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - metricRegistry..................none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - metricsTrackerFactory...........none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - minimumIdle.....................10
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - password........................<masked>
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - poolName........................"HikariPool-1"
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - readOnly........................false
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - registerMbeans..................false
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - scheduledExecutor...............none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - schema..........................none
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - threadFactory...................internal
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - transactionIsolation............default
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - username........................"sa"
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.HikariConfig - validationTimeout...............5000
+2026-12-20 18:07:13 [Thread-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-12-20 18:07:13 [Thread-3] DEBUG c.z.hikari.util.DriverDataSource - Loaded driver with class name com.microsoft.sqlserver.jdbc.SQLServerDriver for jdbcUrl=jdbc:sqlserver://localhost:1433;databaseName=HeadphonesDB;encrypt=false;trustServerCertificate=true
+2026-12-20 18:07:13 [Thread-3] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (2946d32c-08a1-4778-ac98-570298e7900d)
+2026-12-20 18:07:14 [Thread-3] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (2946d32c-08a1-4778-ac98-570298e7900d)
+2026-12-20 18:07:14 [Thread-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:1 ClientConnectionId: 74e5940c-01ed-4daf-a867-f6d98c7094b8
+2026-12-20 18:07:14 [Thread-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-12-20 18:07:14 [Thread-3] ERROR hr.algebra.util.LoggingUtil - [Command already executed] CAUSE = [com.microsoft.sqlserver.jdbc.SQLServerException: There is already an object named 'AdminActivities' in the database.]
+2026-12-20 18:07:14 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=1/10, idle=0/10, active=1, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (5ed50aa6-25cc-43bb-a5c9-b8985f8c7872)
+2026-12-20 18:07:14 [Thread-3] ERROR hr.algebra.util.LoggingUtil - [Admin already exists] CAUSE = [hr.algebra.exceptions.EntityExistantException: Admin already exists]
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (5ed50aa6-25cc-43bb-a5c9-b8985f8c7872)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:2 ClientConnectionId: 6479b0f6-ea20-4e00-8283-62a219aac4d3
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=2/10, idle=2/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (9479d9e9-60c0-452b-a0d0-05e99e89b954)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (9479d9e9-60c0-452b-a0d0-05e99e89b954)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:3 ClientConnectionId: a647fd8c-cf9e-44fe-9d21-87c521dff8f8
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=3/10, idle=3/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (448e4d75-e022-4fcf-8fd5-511456977bf5)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (448e4d75-e022-4fcf-8fd5-511456977bf5)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:4 ClientConnectionId: bd247233-bb3e-4bf3-b15a-da7e99015068
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=4/10, idle=4/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (49ae43b7-411d-4856-9f6d-912be39a957d)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (49ae43b7-411d-4856-9f6d-912be39a957d)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:5 ClientConnectionId: f8b706a3-45b4-4414-81cc-f3510641e6c0
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=5/10, idle=5/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (c154e173-3294-4abf-b6b9-e694a17b2d0c)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (c154e173-3294-4abf-b6b9-e694a17b2d0c)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:6 ClientConnectionId: ad1d89c4-0832-46a9-8a49-eab257f9284f
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=6/10, idle=6/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (d3f3eb28-71b1-4b45-99db-6a4c9da92696)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (d3f3eb28-71b1-4b45-99db-6a4c9da92696)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:7 ClientConnectionId: c1c5063c-5c3f-49f7-8ebd-55c36e8c3d81
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=7/10, idle=7/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (08417723-56be-4319-8268-d6af67e83bdd)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (08417723-56be-4319-8268-d6af67e83bdd)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:8 ClientConnectionId: b73933cf-66ba-48a0-9d2e-a58a63259dcc
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=8/10, idle=8/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (b9d98f79-9daf-46a2-a494-595ee1adcec9)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (b9d98f79-9daf-46a2-a494-595ee1adcec9)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:9 ClientConnectionId: 93bbd083-0c00-43b9-a035-e505890e30e2
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=9/10, idle=9/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Attempting to create/setup new connection (ed87264e-dee3-48ac-aad8-53e360c9ff8c)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Established new connection (ed87264e-dee3-48ac-aad8-53e360c9ff8c)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection ConnectionID:10 ClientConnectionId: 07f2905e-31c7-41a9-8df0-e5a65de2bf26
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After adding stats (total=10/10, idle=10/10, active=0, waiting=0)
+2026-12-20 18:07:14 [HikariPool-1:connection-adder] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Connection not added, stats (total=10/10, idle=10/10, active=0, waiting=0)
+2026-12-20 18:07:15 [Thread-3] INFO  hr.algebra.util.LoggingUtil - API data successfully inserted
+2026-12-20 18:07:29 [JavaFX Application Thread] INFO  hr.algebra.util.LoggingUtil - [LOGIN], entitiy=User, user=asdf1
+2026-12-20 18:07:44 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Pool stats (total=10/10, idle=10/10, active=0, waiting=0)
+2026-12-20 18:07:44 [HikariPool-1:housekeeper] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Fill pool skipped, pool has sufficient level or currently being filled.
+2026-12-20 18:08:06 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-12-20 18:08:06 [JavaFX Application Thread] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Before shutdown stats (total=10/10, idle=10/10, active=0, waiting=0)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:1 ClientConnectionId: 74e5940c-01ed-4daf-a867-f6d98c7094b8: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:2 ClientConnectionId: 6479b0f6-ea20-4e00-8283-62a219aac4d3: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:3 ClientConnectionId: a647fd8c-cf9e-44fe-9d21-87c521dff8f8: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:4 ClientConnectionId: bd247233-bb3e-4bf3-b15a-da7e99015068: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:5 ClientConnectionId: f8b706a3-45b4-4414-81cc-f3510641e6c0: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:6 ClientConnectionId: ad1d89c4-0832-46a9-8a49-eab257f9284f: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:7 ClientConnectionId: c1c5063c-5c3f-49f7-8ebd-55c36e8c3d81: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:8 ClientConnectionId: b73933cf-66ba-48a0-9d2e-a58a63259dcc: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:9 ClientConnectionId: 93bbd083-0c00-43b9-a035-e505890e30e2: (connection evicted)
+2026-12-20 18:08:06 [HikariPool-1:connection-closer] DEBUG com.zaxxer.hikari.pool.PoolBase - HikariPool-1 - Closing connection ConnectionID:10 ClientConnectionId: 07f2905e-31c7-41a9-8df0-e5a65de2bf26: (connection evicted)
+2026-12-20 18:08:06 [JavaFX Application Thread] DEBUG com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - After  shutdown stats (total=0/10, idle=0/10, active=0, waiting=0)
+2026-12-20 18:08:06 [JavaFX Application Thread] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
